@@ -36,13 +36,15 @@
 <h4>Backend</h4>
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Meteor.js-DE4F4F.svg?style=for-the-badge&logo=meteor&logoColor=white">
+  <img src="https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white">
 </p>
 
 <h4>Database</h4>
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge&logo=redis&logoColor=white">
+  <img src="https://img.shields.io/badge/InfluxDB-22ADF6.svg?style=for-the-badge&logo=influxdb&logoColor=white">
 </p>
 
 <h4>AI & Data</h4>
@@ -51,6 +53,9 @@
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white">
   <img src="https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E.svg?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-181717.svg?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
 ---
@@ -107,6 +112,8 @@ QR 기반 식권 인증·기부 플랫폼
 🥈 구름톤 유니브 단풍톤 공모전 우수상 (2024)
 
 📄 ACK 2024 학부생 논문 게재
+
+📄 ICTC 2026 International Conference Paper (Submitted)
 
 ---
 
