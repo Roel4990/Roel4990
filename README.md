@@ -43,8 +43,6 @@
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Redis-DC382D.svg?style=for-the-badge&logo=redis&logoColor=white">
-  <img src="https://img.shields.io/badge/InfluxDB-22ADF6.svg?style=for-the-badge&logo=influxdb&logoColor=white">
 </p>
 
 <h4>AI & Data</h4>
