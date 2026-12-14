@@ -1,6 +1,6 @@
 <div align="center">
 
-# 안녕하세요, 안세홍입니다
+# 안녕하세요, 안세홍입니다.
 
 **Full-stack Engineer** · 실제 업무에 쓰이는 웹서비스를 만들고 운영해 왔습니다.
 
@@ -20,7 +20,7 @@ HR SaaS, 엔터프라이즈 인사관리 시스템, ERP, B2B 무역 플랫폼을
 - React · Next.js 프론트엔드, Node.js · FastAPI 백엔드
 - PostgreSQL · MongoDB 스키마 설계, Firestore → PostgreSQL 데이터 전환
 - AWS(RDS · S3) · Docker 운영, GitHub Actions CI/CD 구성
-- 멀티테넌트 · RBAC 권한 구조, 국가별 개인정보 법규에 맞춘 데이터 분리
+- 멀티테넌트 · RBAC 권한 구조 설계
 
 <br>
 
@@ -48,7 +48,6 @@ HR SaaS, 엔터프라이즈 인사관리 시스템, ERP, B2B 무역 플랫폼을
   - 실적 대시보드, 데이터팀과 협업한 가격 예측 대시보드
 - B2B 무역 플랫폼(SaaS)
   - 회사 인증, 계약서·거래 단계 관리, 분쟁 중재 기능
-  - 국가별 개인정보 법규에 맞춘 DB 분리 구축
 - DB 전환 및 인프라
   - Firestore → PostgreSQL(AWS RDS) 전환, 이관 데이터 정합성 검증, Alembic 마이그레이션
   - Firebase Storage → AWS S3 전환, Presigned URL 기반 파일 접근
