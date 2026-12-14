@@ -122,10 +122,3 @@ QR 기반 식권 인증·기부 플랫폼
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=roel)](https://solved.ac/roel/)
 
 <br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00CB92&height=150&section=footer" />
-
-</div>
-
