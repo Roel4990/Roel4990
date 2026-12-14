@@ -1,8 +1,6 @@
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00CB92&height=150&section=header" />
-
+  
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/Roel4990"/>
 </a>
